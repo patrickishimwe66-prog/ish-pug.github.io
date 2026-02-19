@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ISH PG Tech _260 – Selling computer and phone software and installing Windows in Kigali, Rwanda.">
+<title>ISH PG Tech _260 | Software & Windows Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: 'Roboto', sans-serif; background:#f9f9f9; color:#333;}
+header {background:#007BFF; color:#fff; padding:20px 0; text-align:center; position: sticky; top:0; z-index:100;}
+nav a {color:#fff; margin:0 15px; text-decoration:none; font-weight:500;}
+nav a:hover {text-decoration:underline;}
+section {padding:60px 20px; max-width:1100px; margin:auto;}
+h2 {color:#007BFF; margin-bottom:20px;}
+p, li {line-height:1.6; margin-bottom:10px;}
+ul {list-style: none; padding-left:0;}
+ul li::before {content:'✔'; color:#007BFF; margin-right:8px;}
+.button {background:#007BFF; color:#fff; padding:12px 25px; border:none; cursor:pointer; border-radius:5px; text-decoration:none;}
+.button:hover {background:#0056b3;}
+footer {background:#333; color:#fff; text-align:center; padding:20px; margin-top:40px;}
+form input, form textarea {width:100%; padding:12px; margin:8px 0; border:1px solid #ccc; border-radius:5px;}
+.contact-links a {display:inline-block; margin-right:10px; color:#007BFF; text-decoration:none; font-weight:500;}
+.contact-links a:hover {text-decoration:underline;}
+/* Hero Section */
+#home {text-align:center; background:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover; color:#fff; padding:120px 20px; border-radius:10px; margin-bottom:40px;}
+#home h1 {font-size:40px; margin-bottom:20px; text-shadow:2px 2px 4px rgba(0,0,0,0.5);}
+#home p {font-size:20px; text-shadow:1px 1px 3px rgba(0,0,0,0.5);}
+.card-container {display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px;}
+.card {background:#fff; border-radius:10px; padding:20px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;}
+.card h3 {margin-bottom:10px; color:#007BFF;}
+.card img {width:80px; height:80px; margin-bottom:10px;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ISH PG Tech _260</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h1>Welcome to ISH PG Tech _260</h1>
+  <p>Your trusted IT partner in Kigali, Rwanda. Software sales & professional Windows installation!</p>
+  <a href="#contact" class="button">Get Service Now</a>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/windows-10.png" alt="Windows Installation">
+      <h3>Windows Installation</h3>
+      <p>Professional installation & activation of Windows on all computers. Fast and secure.</p>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/software.png" alt="Computer Software">
+      <h3>Computer Software</h3>
+      <p>We sell licensed software like Microsoft Office, antivirus, and utility tools for computers.</p>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/smartphone.png" alt="Phone Software">
+      <h3>Phone Software</h3>
+      <p>Phone apps, utilities, and software solutions for Android and iOS devices.</p>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/technical-support.png" alt="Technical Support">
+      <h3>Technical Support</h3>
+      <p>Reliable computer repair and troubleshooting services to keep your devices running smoothly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <h2>Our Products</h2>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/microsoft-office-365.png" alt="Microsoft Office">
+      <h3>Microsoft Office</h3>
+      <p>Latest Office packages for home and business use.</p>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/antivirus.png" alt="Antivirus">
+      <h3>Antivirus Software</h3>
+      <p>Protect your devices from malware and viruses with trusted software.</p>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/apps.png" alt="Phone Apps">
+      <h3>Phone Apps</h3>
+      <p>Useful utilities and apps to optimize your mobile devices.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>ISH PG Tech _260 is a trusted IT business in Kigali, Rwanda, specializing in software sales and Windows installation. Our goal is to make technology simple and reliable for everyone. We provide fast service and ensure all our software is genuine and fully functional.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="phone" placeholder="Phone / WhatsApp" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="button">Send Message</button>
+  </form>
+  <div class="contact-links" style="margin-top:15px;">
+    <p>Or contact via WhatsApp:</p>
+    <a href="https://wa.me/250789839881" target="_blank">0789839881</a>
+    <a href="https://wa.me/250733347993" target="_blank">0733347993</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 ISH PG Tech _260. All rights reserved. Kigali, Rwanda.
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Thank you! Your message has been sent.');
+  document.getElementById('contactForm').reset();
+});
+</script>
+
+</body>
+</html>
